@@ -49,7 +49,8 @@ defined('BASEPATH') OR exit('No direct script access allowed');
  * @author		EllisLab Dev Team
  * @link		https://codeigniter.com/userguide3/libraries/output.html
  */
-class CI_Output {
+#[AllowDynamicProperties]   // 👈 Add this
+ class CI_Output {
 
 	/**
 	 * Final output string

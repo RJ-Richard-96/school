@@ -47,7 +47,8 @@ defined('BASEPATH') OR exit('No direct script access allowed');
  * @author		EllisLab Dev Team
  * @link		https://codeigniter.com/userguide3/libraries/exceptions.html
  */
-class CI_Exceptions {
+#[AllowDynamicProperties]   // 👈 Add this
+ class CI_Exceptions {
 
 	/**
 	 * Nesting level of the output buffering mechanism

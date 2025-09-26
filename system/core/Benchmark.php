@@ -50,7 +50,8 @@ defined('BASEPATH') OR exit('No direct script access allowed');
  * @author		EllisLab Dev Team
  * @link		https://codeigniter.com/userguide3/libraries/benchmark.html
  */
-class CI_Benchmark {
+#[AllowDynamicProperties]   // 👈 Add this
+ class CI_Benchmark {
 
 	/**
 	 * List of all benchmark markers
